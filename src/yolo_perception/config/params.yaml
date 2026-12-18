@@ -1,0 +1,31 @@
+# Configuration schema for yolo_perception
+
+model:
+  path: "yolov8n.pt"
+  imgsz: 416
+  device: "auto"  # "auto", "cpu", or GPU index e.g. "0"
+  half: true
+  conf_threshold: 0.45
+  iou_threshold: 0.45
+  max_det: 20
+
+class_filter:
+  enabled: false
+  whitelist: []
+  per_class_conf: {}  # e.g., {"person": 0.60, "car": 0.50}
+
+roi:
+  enabled: true
+  x_ratio: [0.0, 1.0]
+  y_ratio: [0.10, 0.90]
+
+debounce:
+  enabled: true
+  window_size: 5
+  min_hits: 3
+
+ros:
+  input_topic: "/camera/image_raw"
+  detections_topic: "/perception/detections"
+  debug_topic: "/perception/debug_image"
+  publish_debug_image: true

@@ -1,0 +1,39 @@
+# ROS 2
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+eggs/
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+*.trt
+
+# Datasets & Media
+datasets/
+*.mp4
+*.avi
+*.bag
+*.db3
