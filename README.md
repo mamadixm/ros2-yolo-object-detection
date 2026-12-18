@@ -1,4 +1,4 @@
-# تشخیص اشیا با YOLO و ROS 2 (RoboCup IranOpen)
+# تشخیص اشیا با YOLO و ROS 2
 
 پکیج ادراک (Perception) آماده تولید برای **ROS 2 Jazzy** جهت تشخیص بلادرنگ اشیا با استفاده از مدل‌های **YOLO** (`ultralytics`). این مخزن با تمرکز بر اجرای پایدار روی لپ‌تاپ و **Jetson Nano** طراحی شده و از فرمت‌های `.pt`، `.onnx` و TensorRT `.engine` پشتیبانی می‌کند.
 
@@ -123,9 +123,9 @@ ros2 launch yolo_perception yolo_perception.launch.py model_path:=yolov8s.pt deb
 
 ---
 
-## چک‌لیست آموزش مدل اختصاصی (RoboCup IranOpen)
+## چک‌لیست آموزش مدل اختصاصی
 
-برای تشخیص علائم، موانع یا اشیای اختصاصی مسابقات:
+برای تشخیص علائم، موانع یا اشیای اختصاصی:
 
 1. **جمع‌آوری و برچسب‌گذاری داده:** تصاویر محیط واقعی مسابقه (نورپردازی و زوایای مختلف) را جمع‌آوری و با فرمت YOLO برچسب‌گذاری کنید.
 2. **آموزش مدل سبک:** از مدل‌های سبک مانند `yolov8n.pt` یا `yolo11n.pt` با اندازه ورودی `imgsz=416` استفاده کنید.
@@ -133,7 +133,7 @@ ros2 launch yolo_perception yolo_perception.launch.py model_path:=yolov8s.pt deb
 
 ```yaml
 model:
-  path: "custom_iranopen.engine"
+  path: "custom_model.engine"
   imgsz: 416
   device: "auto"
 
